@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<input type="text" placeholder="اسم خود را وارد کنید" id="firstname"> <br>
+<button onclick="greating()">ثبت</button>
+<br>
+<p id="demo"></p>
+
+    
+
+
+    <script>
+        let fname=document.getElementById("firstname");
+let show=document.getElementById("demo");
+        function greating() {
+            show.innerHTML=fname.value + " is greate!";
+        }
+
+    </script>
+    
+</body>
+
+
+
+
+</html>
